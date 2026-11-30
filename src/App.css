@@ -1,0 +1,5 @@
+:root{ --gold:#D4AF37; --black:#111; --bg:#FAF7F4; }
+*{ box-sizing:border-box; }
+body{ margin:0; font-family:'Segoe UI',Arial,sans-serif; background:var(--bg); }
+button{ font-family:inherit; }
+img{ max-width:100%; }
